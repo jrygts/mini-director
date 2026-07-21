@@ -11,8 +11,14 @@ config_version=5
 [application]
 
 config/name="mini-director"
+run/main_scene="uid://cx7lwi1ca7vnl"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Sim="*uid://6x58eg40qgmc"
+Main="*uid://cx7lwi1ca7vnl"
 
 [display]
 
